@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  direction: rtl;
+  @apply bg-[#F5F5F7] text-[#1D1D1F] font-sans;
+  background-image: radial-gradient(circle at 50% 50%, rgba(0, 122, 255, 0.05) 0%, transparent 50%);
+}
+
+/* Apple Glassmorphism */
+.glass-card {
+  @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-sm transition-all duration-300 ease-out;
+}
+
+.glass-card:hover {
+  @apply -translate-y-1 shadow-xl shadow-black/5 bg-white/80;
+}
+
+/* Sidebar Active State */
+.sidebar-item-active {
+  @apply bg-[#007AFF]/10 text-[#007AFF] font-semibold;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300/50 rounded-full hover:bg-gray-400/50;
+}
+
+/* Pastel Status Colors */
+.status-success { @apply bg-[#EBF9EE] text-[#34C759] border border-[#34C759]/20; }
+.status-warning { @apply bg-[#FFF4E5] text-[#FF9500] border border-[#FF9500]/20; }
+.status-danger { @apply bg-[#FFEBEA] text-[#FF3B30] border border-[#FF3B30]/20; }
+.status-info { @apply bg-[#E5F1FF] text-[#007AFF] border border-[#007AFF]/20; }
+
